@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allinone - Sugestões Iniciais</title>
+    <link rel="stylesheet" href="styles-base.css">
+    <link rel="stylesheet" href="styles-pagina5.css">
+</head>
+<body>
+  
+    <div class="screen active" id="screen5">
+        <div class="container">
+             <img src="AI.jpg" id="user_avatar" alt="Avatar">
+            <h1>Tudo pronto! Aqui estão algumas ideias especialmente para você.</h1>
+            <p class="subtitle">Por onde começamos?</p>
+            
+            <div class="suggestions-list">
+                <button class="suggestion-btn">
+                    <span class="suggestion-icon">&lt;/&gt;</span>
+                    <span>Desenvolver padrões de código</span>
+                </button>
+                <button class="suggestion-btn">
+                    <span class="suggestion-icon">&lt;/&gt;</span>
+                    <span>Crie um jogo que ensine conceitos de programação através de narrativas</span>
+                </button>
+                <button class="suggestion-btn">
+                    <span class="suggestion-icon">&lt;/&gt;</span>
+                    <span>Depure meu código e me dê dicas</span>
+                </button>
+            </div>
+            <button class="btn-primary" onclick="window.location.href='pagina5.html'">Tenho meu próprio assunto</button>
+            
+        </div>
+    </div>
+
+   
+    <div class="modal" id="codeModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <div class="modal-body">
+                <div class="modal-left">
+                    <span class="modal-badge">NOVO</span>
+                    <h2>Colabore com Claude na sua base de código</h2>
+                    <ul class="modal-features">
+                        <li>Obtenha programação em par com IA direto no seu terminal com Claude Code</li>
+                        <li>Entregue código melhor mais rapidamente e compreenda bases de código complexas com facilidade</li>
+                        <li>Disponível com um plano Claude Pro ou Max, ou cobrado através da sua conta do Anthropic Console baseado no uso da API</li>
+                    </ul>
+                    <button class="btn-modal-primary" onclick="installCode()">Instalar Claude Code</button>
+                    <button class="btn-modal-secondary" onclick="closeModal()">Talvez depois</button>
+                </div>
+                <div class="modal-right">
+                    <div class="terminal-window">
+                        <div class="terminal-header">
+                            <span class="terminal-dot red"></span>
+                            <span class="terminal-dot yellow"></span>
+                            <span class="terminal-dot green"></span>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-line">$ Welcome to the <span class="terminal-highlight">Claude Code</span> research preview!</div>
+                            <div class="terminal-ascii">
+ </div>
+                            <div class="terminal-line">▶ Login successful. Press <span class="terminal-highlight">Enter</span> to continue</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script-pagina5.js"></script>
+    <script>
+    
+    document.querySelectorAll('.suggestion-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            const suggestion = this.querySelector('span:last-child').textContent;
+            
+    
+            fetch('save_preference.php', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    page: 'pagina4',
+                    selection: suggestion
+                })
+            });
+        });
+    });
+    </script>
+</body>
+</html>

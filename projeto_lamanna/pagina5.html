@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allinone - Planos</title>
+    <link rel="stylesheet" href="styles-base.css">
+    <link rel="stylesheet" href="styles-pagina4.css">
+</head>
+<body>
+   
+    <div class="screen active" id="screen4">
+        <div class="container-wide">
+            <div class="logo-header">
+                 <img src="AI.jpg" id="user_avatar" alt="Avatar">
+                <span class="logo-text">Allinone</span>
+            </div>
+            
+            <h1>Planos que crescem com você</h1>
+            
+            <div class="plans-grid">
+                
+                <div class="plan-card">
+                    <div class="plan-icon">🌱</div>
+                    <h2>Free</h2>
+                    <p class="plan-subtitle">Conheça o Allinone</p>
+                    <div class="plan-price">R$ 0</div>
+                    <button class="btn-primary" onclick="window.location.href='index.html'">Use o Allinone gratuitamente</button>
+                    <ul class="plan-features">
+                        <li>Converse com o Claude na web, iOS e Android</li>
+                        <li>Escrever, editar e criar conteúdo</li>
+                        <li>Analise texto e faça upload de imagens</li>
+                        <li>Gerar código e visualizar dados</li>
+                        <li>Obtenha resultados de busca na web dentro do chat</li>
+                    </ul>
+                </div>
+                
+              
+                <div class="plan-card plan-featured">
+                    <div class="plan-badge">
+                        <span class="badge-option">Mensal</span>
+                        <span class="badge-option">Anual</span>
+                        <span class="badge-discount">Economize 17%</span>
+                    </div>
+                    <div class="plan-icon">🚀</div>
+                    <h2>Pro</h2>
+                    <p class="plan-subtitle">Pesquise, programe e organize</p>
+                    <div class="plan-price">R$ 92<span class="price-period">/mês cobrado anualmente</span></div>
+                    <button class="btn-primary" onclick="window.location.href='pagamentos.html'">Obter plano Pro</button>
+                    <div class="plan-includes">
+                        <p><strong>Tudo do Free e:</strong></p>
+                        <ul class="plan-features">
+                            <li>Mais uso que o Free*</li>
+                            <li>Acesse mais modelos do Allinone</li>
+                            <li>Projetos ilimitados para organizar conversas</li>
+                            <li>Desbloqueie ferramentas avançadas de Pesquisa</li>
+                            <li>Use raciocínio estendido para trabalhos complexos</li>
+                            <li>Conecte o Google Workspace: e-mail, calendário e documentos</li>
+                            <li>Integrações com MCP remoto</li>
+                            <li><span class="link">Incluir Allinone Code</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+               
+                <div class="plan-card">
+                    <div class="plan-icon">⚡</div>
+                    <h2>Max</h2>
+                    <p class="plan-subtitle">Limites maiores, acesso prioritário</p>
+                    <div class="plan-price">A partir de<br>R$ 550<span class="price-period">/mês cobrado mensalmente</span></div>
+                <button class="btn-primary" onclick="window.location.href='pagamento.html'">Obter plano Max</button>
+                    <div class="plan-includes">
+                        <p><strong>Tudo do Pro, mais:</strong></p>
+                        <ul class="plan-features">
+                            <li>Escolha 5x ou 20x mais uso que o Pro*</li>
+                            <li>Limites maiores de saída para todas as tarefas</li>
+                            <li>Acesso antecipado aos recursos avançados do Allinone</li>
+                            <li>Acesso prioritário em horários de alto tráfego</li>
+                            <li><span class="link">Incluir Allinone Code</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="disclaimer">*Limites de uso se aplicam. Os preços exibidos não incluem impostos aplicáveis.</p>
+        </div>
+    </div>
+
+    <script src="script-pagina4.js"></script>
+    <script>
+    
+    document.querySelectorAll('.btn-primary').forEach(btn => {
+        btn.addEventListener('click', function(e) {
+            const planCard = this.closest('.plan-card');
+            const planName = planCard ? planCard.querySelector('h2').textContent : 'Desconhecido';
+            
+            
+            fetch('save_preference.php', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    page: 'pagina5',
+                    selection: 'Plano ' + planName
+                })
+            });
+        });
+    });
+    </script>
+</body>
+</html>

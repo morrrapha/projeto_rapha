@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allinone - Introdução</title>
+    <link rel="stylesheet" href="styles-base.css">
+    <link rel="stylesheet" href="styles-pagina1.css">
+</head>
+<body>
+   
+    <div class="screen active" id="screen1">
+        <div class="container">
+             <img src="AI.jpg" id="user_avatar" alt="Avatar">
+            <h1>Olá, eu sou o Allinone.</h1>
+            <p class="subtitle">Sou seu assistente de IA para fazer brainstorming, criar e aprender juntos.</p>
+            <p class="info-text">Aqui estão algumas coisas que você deveria saber sobre mim:</p>
+            
+            <div class="feature-list">
+                <div class="feature-item">
+                    <div class="feature-icon">👋</div>
+                    <div class="feature-content">
+                        <h3>Curioso? É só perguntar</h3>
+                        <p>Converse comigo sobre qualquer coisa, desde pedidos simples até ideias complexas! Estou sempre pronto para ajudar (literalmente).</p>
+                    </div>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">🛡️</div>
+                    <div class="feature-content">
+                        <h3>Fui criado para ajudar, nunca para prejudicar</h3>
+                        <p>Proteções automatizadas protegem nossas conversas de criar conteúdo violento, abusivo ou enganoso.</p>
+                    </div>
+                </div>
+                
+              
+            </div>
+            
+           <button class="btn-primary" onclick="window.location.href='pagina2.html'">Entendi</button>
+            
+            <script>
+            function markVisitedAndRedirect() {
+                fetch('mark_visited.php', { method: 'POST' })
+                .then(() => {
+                    window.location.href = 'projeto_lamanna/index.html';
+                });
+            }
+            </script>
+        </div>
+    </div>
+</body>
+</html>

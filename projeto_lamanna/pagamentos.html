@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plano Pro - Pagamento</title>
+    <link rel="stylesheet" href="pagamento.css">
+</head>
+<body>
+    <div class="container">
+        <button class="back-button">←</button>
+        
+        <div class="payment-card">
+            <h1 class="title">Plano Pro</h1>
+            
+           
+            <div class="plan-selection">
+                <button class="plan-option active" data-plan="monthly">
+                    <div class="plan-radio"></div>
+                    <div class="plan-details">
+                        <div class="plan-name">Mensal</div>
+                        <div class="plan-price">R$ 110,00 por mês + impostos</div>
+                    </div>
+                </button>
+                
+                <button class="plan-option" data-plan="annual">
+                    <div class="plan-radio"></div>
+                    <div class="plan-details">
+                        <div class="plan-name">Anual</div>
+                        <div class="plan-price">R$ 1.100,00 anual + impostos</div>
+                    </div>
+                    <div class="plan-badge">Economize 17%</div>
+                </button>
+            </div>
+            
+            
+            <div class="order-details">
+                <h2>Detalhes do pedido</h2>
+                <div class="order-item">
+                    <div>
+                        <div class="order-item-name">Plano Pro</div>
+                        <div class="order-item-type">Mensal</div>
+                    </div>
+                    <div class="order-item-price">R$ 110</div>
+                </div>
+                
+                <div class="order-divider"></div>
+                
+                <div class="order-summary">
+                    <div class="order-row">
+                        <span>Subtotal</span>
+                        <span>R$ 110</span>
+                    </div>
+                    <div class="order-row total">
+                        <span>Total a pagar hoje</span>
+                        <span>R$ 110</span>
+                    </div>
+                </div>
+                
+                <div class="order-info">
+                    <span class="info-icon">ⓘ</span>
+                    <span class="info-text">Sua assinatura será renovada automaticamente em 04/11/2025. Você será cobrado R$ 92,00 por mês + impostos.</span>
+                </div>
+            </div>
+            
+            <!-- Forma de pagamento -->
+            <div class="payment-form">
+                <h2>Forma de pagamento</h2>
+                <p class="form-subtitle">Nome completo</p>
+                
+                <input type="text" class="form-input" placeholder="Seu da mascunha do pai gracoso" id="fullName">
+                
+               <p class="form-subtitle">País ou região</p>
+<select class="form-select" id="country" name="country" required>
+    <option value="">Selecione um país</option>
+    <option value="afeganistao">Afeganistão</option>
+    <option value="africa_do_sul">África do Sul</option>
+    <option value="albania">Albânia</option>
+    <option value="alemanha">Alemanha</option>
+    <option value="andorra">Andorra</option>
+    <option value="angola">Angola</option>
+    <option value="antigua_e_barbuda">Antígua e Barbuda</option>
+    <option value="arabia_saudita">Arábia Saudita</option>
+    <option value="argelia">Argélia</option>
+    <option value="argentina">Argentina</option>
+    <option value="armenia">Armênia</option>
+    <option value="australia">Austrália</option>
+    <option value="austria">Áustria</option>
+    <option value="azerbaijao">Azerbaijão</option>
+    <option value="bahamas">Bahamas</option>
+    <option value="bangladesh">Bangladesh</option>
+    <option value="barbados">Barbados</option>
+    <option value="barein">Bahrein</option>
+    <option value="belgica">Bélgica</option>
+    <option value="belize">Belize</option>
+    <option value="benin">Benim</option>
+    <option value="bielorrussia">Bielorrússia</option>
+    <option value="bolivia">Bolívia</option>
+    <option value="bosnia_e_herzegovina">Bósnia e Herzegovina</option>
+    <option value="botsuana">Botsuana</option>
+    <option value="brasil">Brasil</option>
+    <option value="brunei">Brunei</option>
+    <option value="bulgaria">Bulgária</option>
+    <option value="burkina_faso">Burkina Faso</option>
+    <option value="burundi">Burundi</option>
+    <option value="butao">Butão</option>
+    <option value="cabo_verde">Cabo Verde</option>
+    <option value="camaroes">Camarões</option>
+    <option value="camboja">Camboja</option>
+    <option value="canada">Canadá</option>
+    <option value="catara">Catar</option>
+    <option value="chade">Chade</option>
+    <option value="chile">Chile</option>
+    <option value="china">China</option>
+    <option value="chipre">Chipre</option>
+    <option value="colombia">Colômbia</option>
+    <option value="comores">Comores</option>
+    <option value="congo">Congo</option>
+    <option value="coreia_do_norte">Coreia do Norte</option>
+    <option value="coreia_do_sul">Coreia do Sul</option>
+    <option value="costa_do_marfim">Costa do Marfim</option>
+    <option value="costa_rica">Costa Rica</option>
+    <option value="croacia">Croácia</option>
+    <option value="cuba">Cuba</option>
+    <option value="dinamarca">Dinamarca</option>
+    <option value="djibuti">Djibuti</option>
+    <option value="dominica">Dominica</option>
+    <option value="egito">Egito</option>
+    <option value="emirados_arabes_unidos">Emirados Árabes Unidos</option>
+    <option value="equador">Equador</option>
+    <option value="eritreia">Eritreia</option>
+    <option value="escocia">Escócia</option>
+    <option value="eslovaquia">Eslováquia</option>
+    <option value="eslovenia">Eslovênia</option>
+    <option value="espanha">Espanha</option>
+    <option value="estados_unidos">Estados Unidos</option>
+    <option value="estonia">Estônia</option>
+    <option value="etiopia">Etiópia</option>
+    <option value="fiji">Fiji</option>
+    <option value="filipinas">Filipinas</option>
+    <option value="finlandia">Finlândia</option>
+    <option value="franca">França</option>
+    <option value="gabon">Gabão</option>
+    <option value="gambia">Gâmbia</option>
+    <option value="gana">Gana</option>
+    <option value="georgia">Geórgia</option>
+    <option value="granada">Granada</option>
+    <option value="grecia">Grécia</option>
+    <option value="guatemala">Guatemala</option>
+    <option value="guiana">Guiana</option>
+    <option value="guiana francesa">Guiana Francesa</option>
+    <option value="guine">Guiné</option>
+    <option value="guine_bissau">Guiné-Bissau</option>
+    <option value="guine_equatorial">Guiné Equatorial</option>
+    <option value="haiti">Haiti</option>
+    <option value="holanda">Holanda</option>
+    <option value="honduras">Honduras</option>
+    <option value="hungria">Hungria</option>
+    <option value="iemen">Iêmen</option>
+    <option value="india">Índia</option>
+    <option value="indonesia">Indonésia</option>
+    <option value="ira">Irã</option>
+    <option value="iraque">Iraque</option>
+    <option value="irlanda">Irlanda</option>
+    <option value="islandia">Islândia</option>
+    <option value="israel">Israel</option>
+    <option value="italia">Itália</option>
+    <option value="jamaica">Jamaica</option>
+    <option value="japao">Japão</option>
+    <option value="jordania">Jordânia</option>
+    <option value="kiribati">Kiribati</option>
+    <option value="kuwait">Kuwait</option>
+    <option value="laos">Laos</option>
+    <option value="lesoto">Lesoto</option>
+    <option value="letonia">Letônia</option>
+    <option value="libano">Líbano</option>
+    <option value="liberia">Libéria</option>
+    <option value="libia">Líbia</option>
+    <option value="liechtenstein">Liechtenstein</option>
+    <option value="lituania">Lituânia</option>
+    <option value="luxemburgo">Luxemburgo</option>
+    <option value="macedonia_do_norte">Macedônia do Norte</option>
+    <option value="madagascar">Madagascar</option>
+    <option value="malasia">Malásia</option>
+    <option value="malaui">Malaui</option>
+    <option value="maldivas">Maldivas</option>
+    <option value="mali">Mali</option>
+    <option value="malta">Malta</option>
+    <option value="marrocos">Marrocos</option>
+    <option value="mauricio">Maurício</option>
+    <option value="mauritania">Mauritânia</option>
+    <option value="mexico">México</option>
+    <option value="mianmar">Mianmar</option>
+    <option value="micronesia">Micronésia</option>
+    <option value="moçambique">Moçambique</option>
+    <option value="moldavia">Moldávia</option>
+    <option value="monaco">Mônaco</option>
+    <option value="mongolia">Mongólia</option>
+    <option value="montenegro">Montenegro</option>
+    <option value="namibia">Namíbia</option>
+    <option value="nauru">Nauru</option>
+    <option value="nepal">Nepal</option>
+    <option value="nicaragua">Nicarágua</option>
+    <option value="niger">Níger</option>
+    <option value="nigeria">Nigéria</option>
+    <option value="noruega">Noruega</option>
+    <option value="nova_zelandia">Nova Zelândia</option>
+    <option value="oma">Omã</option>
+    <option value="palau">Palau</option>
+    <option value="panama">Panamá</option>
+    <option value="papua_nova_guine">Papua-Nova Guiné</option>
+    <option value="paquistao">Paquistão</option>
+    <option value="paraguai">Paraguai</option>
+    <option value="peru">Peru</option>
+    <option value="polonia">Polônia</option>
+    <option value="portugal">Portugal</option>
+    <option value="quenia">Quênia</option>
+    <option value="quirguistao">Quirguistão</option>
+    <option value="reino_unido">Reino Unido</option>
+    <option value="republica_centro_africana">República Centro-Africana</option>
+    <option value="republica_dominicana">República Dominicana</option>
+    <option value="republica_tcheca">República Tcheca</option>
+    <option value="romenia">Romênia</option>
+    <option value="ruanda">Ruanda</option>
+    <option value="russia">Rússia</option>
+    <option value="salvador">El Salvador</option>
+    <option value="samoa">Samoa</option>
+    <option value="santa_lucia">Santa Lúcia</option>
+    <option value="sao_cristovao_e_nevis">São Cristóvão e Nevis</option>
+    <option value="sao_marino">San Marino</option>
+    <option value="sao_tome_e_principe">São Tomé e Príncipe</option>
+    <option value="senegal">Senegal</option>
+    <option value="serra_leoa">Serra Leoa</option>
+    <option value="servia">Sérvia</option>
+    <option value="singapura">Singapura</option>
+    <option value="siria">Síria</option>
+    <option value="somalia">Somália</option>
+    <option value="sri_lanka">Sri Lanka</option>
+    <option value="sudao">Sudão</option>
+    <option value="suecia">Suécia</option>
+    <option value="suica">Suíça</option>
+    <option value="suriname">Suriname</option>
+    <option value="tailandia">Tailândia</option>
+    <option value="taiwan">Taiwan</option>
+    <option value="tajiquistao">Tajiquistão</option>
+    <option value="tanzania">Tanzânia</option>
+    <option value="timor_leste">Timor-Leste</option>
+    <option value="togo">Togo</option>
+    <option value="tonga">Tonga</option>
+    <option value="trindade_e_tobago">Trindade e Tobago</option>
+    <option value="tunisia">Tunísia</option>
+    <option value="turcomenistao">Turcomenistão</option>
+    <option value="turquia">Turquia</option>
+    <option value="ucrania">Ucrânia</option>
+    <option value="uganda">Uganda</option>
+    <option value="uruguai">Uruguai</option>
+    <option value="uzbequistao">Uzbequistão</option>
+    <option value="vanuatu">Vanuatu</option>
+    <option value="vaticano">Vaticano</option>
+    <option value="venezuela">Venezuela</option>
+    <option value="vietna">Vietnã</option>
+    <option value="zambia">Zâmbia</option>
+    <option value="zimbabue">Zimbábue</option>
+</select>
+
+                
+                <p class="form-subtitle">Código</p>
+                <input type="text" class="form-input" placeholder="" id="zipCode">
+                
+                <p class="form-subtitle">Número do cartão</p>
+                <div class="card-input-wrapper">
+                    <input type="text" class="form-input card-number" placeholder="1234 1234 1234 1234" id="cardNumber" maxlength="19">
+                    <div class="card-brands">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='20' viewBox='0 0 32 20'%3E%3Crect width='32' height='20' rx='2' fill='%23fff'/%3E%3Ccircle cx='12' cy='10' r='6' fill='%23eb001b'/%3E%3Ccircle cx='20' cy='10' r='6' fill='%23f79e1b'/%3E%3C/svg%3E" alt="Mastercard">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='20' viewBox='0 0 32 20'%3E%3Crect width='32' height='20' rx='2' fill='%231434cb'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='10' font-weight='bold'%3EVISA%3C/text%3E%3C/svg%3E" alt="Visa">
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-col">
+                        <p class="form-subtitle">Data de validade</p>
+                        <input type="text" class="form-input" placeholder="MM / AA" id="expiry" maxlength="7">
+                    </div>
+                    <div class="form-col">
+                        <p class="form-subtitle">Código de segurança</p>
+                        <input type="text" class="form-input" placeholder="CVC" id="cvc" maxlength="4">
+                    </div>
+                </div>
+                
+                <div class="tax-id-section">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="taxIdCheckbox">
+                        <span>ID fiscal da empresa (opcional)</span>
+                    </label>
+                    <p class="tax-id-info">Se você fornecer um ID fiscal, o "Nome completo" acima deve ser o nome da sua empresa.</p>
+                    
+                    <select class="form-select" id="taxIdType" disabled>
+                        <option value="">Select tax ID type</option>
+                        <option value="cnpj">CNPJ</option>
+                        <option value="cpf">CPF</option>
+                    </select>
+                </div>
+                
+                <div class="terms-section">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="termsCheckbox">
+                        <span>Você concorda que a Anthropic cobrará do seu cartão o valor acima agora e de forma recorrente mensalmente até que você cancele sua assinatura. Você pode cancelar a qualquer momento nas configurações da sua conta.</span>
+                    </label>
+                </div>
+                
+                <button class="submit-button" id="submitButton" disabled>Assinar</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="pagamento.js"></script>
+</body>
+</html>

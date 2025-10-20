@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allinone - Seleção de Tópicos</title>
+    <link rel="stylesheet" href="styles-base.css">
+    <link rel="stylesheet" href="styles-pagina2.css">
+</head>
+<body>
+    
+    <div class="screen active" id="screen2">
+        <div class="container">
+             <img src="AI.jpg" id="user_avatar" alt="Avatar">
+            <h1>Do que você gosta, <span id="username">usuário</span>? Escolha três tópicos para explorar.</h1>
+            
+            <div class="topics-grid">
+                <button class="topic-btn" data-topic="programming">
+                    <span class="topic-icon">&lt;/&gt;</span>
+                    <span>Programação e desenvolvimento</span>
+                </button>
+                <button class="topic-btn" data-topic="learning">
+                    <span class="topic-icon">🎓</span>
+                    <span>Aprendizado e estudos</span>
+                </button>
+                <button class="topic-btn" data-topic="writing">
+                    <span class="topic-icon">✏️</span>
+                    <span>Redação e criação de conteúdo</span>
+                </button>
+                <button class="topic-btn" data-topic="business">
+                    <span class="topic-icon">📈</span>
+                    <span>Negócios e estratégia</span>
+                </button>
+                <button class="topic-btn" data-topic="design">
+                    <span class="topic-icon">🎨</span>
+                    <span>Design e criatividade</span>
+                </button>
+                <button class="topic-btn" data-topic="daily">
+                    <span class="topic-icon">☕</span>
+                    <span>Assuntos do dia a dia</span>
+                </button>
+                <button class="topic-btn" data-topic="claude">
+                    <span class="topic-icon">💡</span>
+                    <span>Escolha do Claude</span>
+                </button>
+            </div>
+            
+            <button class="btn-primary" onclick="window.location.href='pagina4.html'">Vamos lá</button>
+        </div>
+    </div>
+
+    <script src="script-pagina2.js"></script>
+    <script>
+    
+    fetch('get_user.php')
+        .then(res => res.json())
+        .then(data => {
+            document.getElementById('username').textContent = data.username;
+        })
+        .catch(() => {
+            document.getElementById('username').textContent = 'usuário';
+        });
+    
+   
+    document.querySelectorAll('.topic-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+            const topic = this.dataset.topic;
+            const topicName = this.querySelector('span:last-child').textContent;
+            
+           
+            this.classList.toggle('selected');
+            
+           
+            fetch('save_user_preference.php', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    page: 'pagina3',
+                    selection: topicName
+                })
+            });
+        });
+    });
+    </script>
+</body>
+</html>

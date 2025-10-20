@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barra de Pesquisa</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+
+<body>
+  <div class="container">
+    <button id="mobile-menu-btn" class="mobile-menu-btn">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav id="sidebar">
+      <div id="sidebar_content">
+        <div id="user">
+          <img src="AI.jpg" id="user_avatar" alt="Avatar">
+          <p id="user_infos">
+            <span class="item-description" id="user_name">Carregando...</span>
+          </p>
+          <!-- Botão de Plano -->
+          <div id="planButton" style="margin-top: 10px;"></div>
+        </div>
+        <ul id="side_items">
+          <li class="side-item"><a href="index.html"><i class="fa-solid fa-comments"></i><span
+                class="item-description">Bate-papo</span></a></li>
+          <li class="side-item"><a href="#"><i class="fa-solid fa-microphone"></i><span
+                class="item-description">Alli</span></a></li>
+          <li class="side-item"><a href="#"><i class="fa-solid fa-folder"></i><span
+                class="item-description">Arquivos</span></a></li>
+          <li class="side-item"><a href="#"><i class="fa-solid fa-list-check"></i><span
+                class="item-description">Tarefas</span></a></li>
+          <li class="side-item"><a href="#"><i class="fa-solid fa-project-diagram"></i><span
+                class="item-description">Projetos</span></a></li>
+        </ul>
+        <div id="search_history" style="margin: 15px 0 0 0; padding: 0; display: none; flex: 1;">
+          <h4 style="margin: 0 0 10px 0; color: #fff; font-size: 0.9rem; padding: 0 10px;">Histórico</h4>
+          <ul id="history_list" style="list-style: none; padding: 0; margin: 0;">
+          </ul>
+        </div>
+        <button id="open_btn">
+          <i id="open_btn_icon" class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <div id="logout">
+        <button id="logout_btn" onclick="window.location.href='logout.php'">
+          <i class="fa-solid fa-right-from-bracket"></i>
+          <span class="item-description">Sair</span>
+        </button>
+      </div>
+    </nav>
+
+    <main>
+      <img src="AI.jpg" id="aiImage" alt="AI Avatar">
+      <h1>Allinone</h1>
+      <div id="pastedImagePreview" style="display: none; text-align: center; margin-bottom: 10px;">
+        <div style="position: relative; display: inline-block;">
+          <img id="previewImage"
+            style="max-width: 100px; max-height: 100px; border-radius: 8px; border: 2px solid #2A2A2A;" />
+          <button id="removePreview"
+            style="position: absolute; top: -5px; right: -5px; background: #dc3545; color: white; border: none; border-radius: 50%; width: 20px; height: 20px; cursor: pointer; font-size: 12px;">&times;</button>
+        </div>
+      </div>
+      <div class="search">
+        <label for="searchInput">
+          <span class="material-symbols-outlined">search</span>
+        </label>
+        <input type="text" id="searchInput" placeholder="O que você quer saber?" />
+        <button id="voiceBtn" class="voice-btn">
+          <i class="fa-solid fa-microphone"></i>
+        </button>
+        <button id="fileBtn" class="file-btn">
+          <i class="fa-solid fa-image"></i>
+        </button>
+        <input type="file" id="fileInput" accept="image/*,video/*,.pdf" style="display: none;" multiple>
+        <i id="clipBtn" class="fa-solid fa-paperclip" style="margin-left: 10px; color: #ffffff; cursor: pointer;"></i>
+      </div>
+
+      <div id="clipMenu" class="clip-menu">
+        <div class="clip-option" data-option="think">
+          <i class="fa-solid fa-brain"></i>
+          <span>Pensa durante mais tempo</span>
+        </div>
+        <div class="clip-option" data-option="investigate">
+          <i class="fa-solid fa-search-plus"></i>
+          <span>Investigar a fundo</span>
+        </div>
+        <div class="clip-separator"></div>
+        <div class="clip-option" data-option="web">
+          <i class="fa-solid fa-globe"></i>
+          <span>Procurar na web</span>
+        </div>
+        <div class="clip-option" data-option="canvas">
+          <i class="fa-solid fa-paint-brush"></i>
+          <span>Canvas</span>
+        </div>
+        <div class="clip-option" data-option="onedrive">
+          <i class="fa-brands fa-microsoft"></i>
+          <span>Ligar OneDrive</span>
+        </div>
+        <div class="clip-option" data-option="sharepoint">
+          <i class="fa-solid fa-share-nodes"></i>
+          <span>Ligar SharePoint</span>
+        </div>
+      </div>
+
+      <div class="card-container">
+
+      </div>
+
+
+
+      <!-- Notificações -->
+      <div id="notification"
+        style="display: none; position: fixed; top: 20px; left: 50%; transform: translateX(-50%); z-index: 10000; padding: 20px; border-radius: 8px;color: white; font-size: 16px; text-align: center; min-width: 300px;">
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="login-script.js"></script>
+  <script src="plan-simple.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,572 @@
+/* Sound Effects Page Styles */
+
+/* Page Header */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.page-header h1 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #1a202c;
+}
+
+.soundboard-btn {
+    background-color: #f7fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #4a5568;
+    transition: all 0.2s;
+}
+
+.soundboard-btn:hover {
+    background-color: #edf2f7;
+    border-color: #cbd5e0;
+}
+
+/* Tabs */
+.tabs-container {
+    margin-bottom: 24px;
+}
+
+.tabs {
+    display: flex;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    padding: 12px 16px;
+    font-size: 14px;
+    color: #718096;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+}
+
+.tab-btn.active {
+    color: #3182ce;
+    border-bottom-color: #3182ce;
+    font-weight: 500;
+}
+
+.tab-btn:hover:not(.active) {
+    color: #4a5568;
+}
+
+/* Search Section */
+.search-section {
+    margin-bottom: 32px;
+}
+
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.search-input-wrapper {
+    position: relative;
+    flex: 1;
+    min-width: 300px;
+}
+
+.search-input-wrapper i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #a0aec0;
+}
+
+.search-input {
+    width: 100%;
+    padding: 12px 12px 12px 40px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.search-input:focus {
+    border-color: #3182ce;
+    box-shadow: 0 0 0 3px rgba(49, 130, 206, 0.1);
+}
+
+.search-filters {
+    display: flex;
+    gap: 8px;
+}
+
+.filter-btn {
+    background-color: #f7fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 8px 12px;
+    font-size: 14px;
+    color: #4a5568;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.2s;
+}
+
+.filter-btn:hover {
+    background-color: #edf2f7;
+    border-color: #cbd5e0;
+}
+
+.trending-dropdown {
+    position: relative;
+}
+
+.trending-dropdown select {
+    appearance: none;
+    background-color: #f7fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 8px 32px 8px 12px;
+    font-size: 14px;
+    color: #4a5568;
+    cursor: pointer;
+    outline: none;
+}
+
+.trending-dropdown i {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #a0aec0;
+    pointer-events: none;
+}
+
+/* Categories Grid */
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.category-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 24px 16px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.category-card:hover {
+    border-color: #cbd5e0;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.category-image {
+    width: 60px;
+    height: 60px;
+    background-color: #f7fafc;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px;
+}
+
+.category-image i {
+    font-size: 24px;
+    color: #4a5568;
+}
+
+.category-card h3 {
+    font-size: 14px;
+    font-weight: 500;
+    color: #2d3748;
+    margin: 0;
+}
+
+/* Sound Effects List */
+.sound-effects-list {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 24px;
+}
+
+.list-header {
+    display: grid;
+    grid-template-columns: 1fr 80px 120px;
+    gap: 16px;
+    padding: 16px 20px;
+    background-color: #f7fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.column-header {
+    font-size: 12px;
+    font-weight: 600;
+    color: #718096;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.sound-item {
+    display: grid;
+    grid-template-columns: 1fr 80px 120px;
+    gap: 16px;
+    padding: 16px 20px;
+    border-bottom: 1px solid #f1f5f9;
+    align-items: center;
+    transition: background-color 0.2s;
+}
+
+.sound-item:hover {
+    background-color: #f8fafc;
+}
+
+.sound-item:last-child {
+    border-bottom: none;
+}
+
+.sound-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.play-btn {
+    width: 32px;
+    height: 32px;
+    border: none;
+    border-radius: 50%;
+    background-color: #3182ce;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    flex-shrink: 0;
+}
+
+.play-btn:hover {
+    background-color: #2c5282;
+}
+
+.sound-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.sound-title {
+    font-size: 14px;
+    font-weight: 500;
+    color: #2d3748;
+    margin-bottom: 2px;
+}
+
+.sound-category {
+    font-size: 12px;
+    color: #718096;
+}
+
+.waveform {
+    margin-left: 12px;
+}
+
+.waveform-canvas {
+    width: 200px;
+    height: 40px;
+    background-color: #f7fafc;
+    border-radius: 4px;
+}
+
+.sound-duration {
+    font-size: 14px;
+    color: #4a5568;
+    text-align: center;
+}
+
+.sound-downloads {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.download-count {
+    font-size: 14px;
+    color: #4a5568;
+}
+
+.download-btn {
+    width: 28px;
+    height: 28px;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    background-color: #ffffff;
+    color: #4a5568;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.download-btn:hover {
+    background-color: #f7fafc;
+    border-color: #cbd5e0;
+}
+
+/* Upgrade Banner */
+.upgrade-banner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    margin: 0 -1px;
+}
+
+.upgrade-icon {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.upgrade-text {
+    flex: 1;
+    font-size: 14px;
+}
+
+.upgrade-btn {
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 6px;
+    padding: 8px 16px;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.upgrade-btn:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Search Tip */
+.search-tip {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 24px;
+}
+
+.tip-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.tip-content i {
+    color: #ed8936;
+    margin-top: 2px;
+}
+
+.tip-content span {
+    font-weight: 500;
+    color: #2d3748;
+    margin-bottom: 4px;
+    display: block;
+}
+
+.tip-content p {
+    font-size: 14px;
+    color: #718096;
+    margin: 0;
+}
+
+/* Enhanced Settings Panel for Sound Effects */
+.soundboard-section {
+    padding: 16px 0;
+}
+
+.soundboard-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    padding: 16px;
+    background-color: #f7fafc;
+    border-radius: 8px;
+}
+
+.stat-item {
+    text-align: center;
+}
+
+.stat-value {
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.stat-label {
+    font-size: 12px;
+    color: #718096;
+}
+
+.audio-controls-section {
+    margin-bottom: 24px;
+}
+
+.control-group {
+    margin-bottom: 16px;
+}
+
+.control-label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #4a5568;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.audio-slider {
+    width: 100%;
+    height: 4px;
+    border-radius: 2px;
+    background: #e2e8f0;
+    outline: none;
+    -webkit-appearance: none;
+}
+
+.audio-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: #3182ce;
+    cursor: pointer;
+    border: 2px solid white;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.mode-selection {
+    margin-bottom: 24px;
+}
+
+.mode-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.mode-option input[type="radio"] {
+    width: 16px;
+    height: 16px;
+}
+
+.mode-option label {
+    font-size: 14px;
+    color: #2d3748;
+    cursor: pointer;
+}
+
+.privacy-notice {
+    background-color: #ebf8ff;
+    border: 1px solid #bee3f8;
+    border-radius: 8px;
+    padding: 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.privacy-notice i {
+    color: #3182ce;
+    margin-top: 2px;
+}
+
+.privacy-notice p {
+    flex: 1;
+    font-size: 12px;
+    color: #2c5282;
+    margin: 0 0 8px 0;
+    line-height: 1.4;
+}
+
+.update-notice-btn {
+    background-color: #3182ce;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 8px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.update-notice-btn:hover {
+    background-color: #2c5282;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .search-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .search-input-wrapper {
+        min-width: auto;
+    }
+    
+    .search-filters {
+        justify-content: center;
+    }
+    
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .sound-item {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+    
+    .list-header {
+        display: none;
+    }
+    
+    .sound-downloads {
+        justify-content: flex-start;
+        gap: 12px;
+    }
+}

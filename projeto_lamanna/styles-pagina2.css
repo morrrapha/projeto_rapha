@@ -1,0 +1,42 @@
+/* Topics Grid (Tela 2) */
+.topics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.topic-btn {
+    background-color: #3a3a3a;
+    border: 2px solid #3a3a3a;
+    color: #e0e0e0;
+    padding: 18px 24px;
+    border-radius: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    text-align: left;
+}
+
+.topic-btn:hover {
+    background-color: #4a4a4a;
+    border-color: #5a5a5a;
+}
+
+.topic-btn.selected {
+    background-color: #4a5a6a;
+    border-color: #6b9bd4;
+}
+
+.topic-icon {
+    font-size: 20px;
+}
+
+@media (max-width: 768px) {
+    .topics-grid {
+        grid-template-columns: 1fr;
+    }
+}
